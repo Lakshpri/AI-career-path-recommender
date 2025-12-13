@@ -1,119 +1,184 @@
-🚀 AI Career Path Recommender (ML + NLP + Streamlit)
 
-A smart AI-powered career guidance system that matches your skills or résumé text to the best career paths using TF-IDF + Cosine Similarity.
-The app also identifies skill gaps, recommends learning resources, and generates a personalized 4-week action plan with mini-project ideas — all inside a premium dark-mode UI.
+# 💙 AI Career Path Recommender (ML + NLP + Streamlit)
+### *Your personal AI-powered guide to choosing the right career with confidence*
 
-🌟 ✨ Live Demo
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Track-Machine%20Learning-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Domain-AI%20%26%20NLP-purple?style=for-the-badge">
+  <img src="https://img.shields.io/badge/UI-Streamlit-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Goal-Career%20Clarity-orange?style=for-the-badge">
+</p>
 
+---
+
+## 🌐 Live Demo  
 🔗 https://ai-career-path-recommender-o93nikvymedh6bfpmwewqz.streamlit.app/
 
-📖 About the Project
+---
 
-Choosing the right career can feel confusing — especially for students who don’t know where they stand or what skills they lack.
-This project solves that problem using Machine Learning + NLP + a clean UI, giving users instant clarity in a single click.
+# 📘 About This Project
 
-->Users enter their skills (or paste résumé text), and the ML engine predicts:
+Choosing a career can be confusing — especially for students who aren’t sure what skills they have or what they should learn next.
 
-->Best-matching job roles
-->Match percentage
-->Strengths & missing skills
-->Recommended courses
-->A 4-week personalized study roadmap
-->Real project ideas to build
-->Salary expectations
+This project solves that problem using **Machine Learning + NLP** to provide instant clarity.
 
-It is basically an AI Career Coach built using classical ML techniques.
+### The ML engine predicts:
+- 🎯 Best-matching job roles  
+- 📊 Match percentage  
+- 🧠 Strengths & missing skills  
+- 📚 Recommended courses  
+- 🗓️ A personalized 4-week roadmap  
+- 🚀 Real mini-project ideas  
+- 💸 Salary expectations  
 
-✨ Features
-🔍 Smart Recommendation System
+This tool acts as a **personal AI Career Coach**.
 
-TF-IDF + Cosine Similarity to match user skills → job roles
+---
 
-Ranks top N recommended careers
+# ✨ Features
 
-💡 Skill Analysis
+## 🔍 Smart Recommendation System
+- Uses TF-IDF + Cosine Similarity  
+- Matches users to 75+ job roles  
+- Shows match score (%)  
 
-Extracts strengths
-Identifies missing skills
-Prioritizes what to learn first
+## 💼 Career Insights
+- Top recommended jobs  
+- Salary range estimates  
 
-📚 Personalized Learning Resources
+## 🧠 Skill Analysis
+- Extracts strengths  
+- Identifies missing skills  
+- Prioritizes the order to learn them  
 
-Curated Udemy / Coursera suggestions
-Auto-generated based on missing skills
+## 📚 Personalized Learning Resources
+- Curated Udemy / Coursera suggestions  
+- Auto-generated based on missing skills  
 
-🗓️ 4-Week Personalized Roadmap
+## 🗓️ 4-Week Personalized Roadmap
+- Week-by-week plan  
+- Exercises  
+- Mini-project  
+- Interview preparation  
 
-A full learning plan
-Weekly goals
-Practical exercises
-Capstone project suggestions
+## 🚀 Mini Projects
+- Role-specific real-world project ideas  
 
-🚀 Mini Projects
+## 🎨 Premium Dark Mode UI
+- Custom CSS  
+- Modern cards, badges, and expanders  
+- Dashboard-style layout  
 
-Role-based real-world mini project ideas
+## 📝 Resume Input Support
+Users can either:
+- Type skills manually  
+- Paste résumé text  
+The system extracts useful tokens automatically.
 
-🎨 Premium Dark Mode UI
+---
 
-Custom CSS
-Cards, pills, expanders
-Dashboard-like feel
+# 🛠 Tech Stack
 
-📝 Resume Input Support
+| Layer | Technology |
+|-------|------------|
+| Machine Learning | TF-IDF, Cosine Similarity |
+| NLP | Text normalization, token extraction |
+| Backend Logic | Python |
+| Data Processing | pandas, numpy |
+| Frontend | Streamlit + Custom CSS |
+| Deployment | Streamlit Cloud |
 
-User can either type skills OR paste résumé text
-App extracts most frequent skill tokens
+---
 
-🛠 Tech Stack
-🧠 Machine Learning / NLP
-Python
-TF-IDF (sklearn)
-Cosine Similarity
-Text normalization
+# 🧩 System Architecture
 
-🗂 Data Processing
-pandas
-numpy
-
-🎨 Frontend / UI
-Streamlit
-Custom CSS
-Responsive grid layout
-
-📁 Deployment
-Streamlit Cloud
-
-Architecture
-User Input (skills or resume text)
-        ↓
+User Input (skills or résumé text)
+↓
 Text Cleaning / Normalization
-        ↓
+↓
 TF-IDF Vectorizer (Feature Extraction)
-        ↓
-Cosine Similarity (Similarity Scores)
-        ↓
-Top-N Role Ranking
-        ↓
+↓
+Cosine Similarity (Role Matching)
+↓
+Top-N Career Recommendations
+↓
 Strength & Gap Analysis
-        ↓
-Resource Recommendations
-        ↓
-4-Week Action Plan Generator
-        ↓
+↓
+Personalized Learning Plan
+↓
 Mini Project Suggestions
-        ↓
+↓
 Streamlit UI Rendering
 
-🔁 Project Workflow (High Detail)
+yaml
+Copy code
 
-✍️ User enters skills
-🧼 App cleans text
-🧠 TF-IDF learns weights for skills
-📊 User input converted to vector
-📈 Cosine similarity computes match scores
-🎯 Top roles ranked and selected
-🧩 Strengths & gaps extracted
-📚 Resource suggestions fetched
-🗓 4-week plan is created dynamically
-🚀 Mini-project ideas shown
-🎨 UI displays complete results
+---
+
+# 🔁 Workflow
+
+🧑‍💻 Enter Skills / Resume
+→ 🧼 Clean Text
+→ 🧠 TF-IDF Vectorization
+→ 📊 Compare Vectors
+→ 🎯 Show Top Job Roles
+→ 🧩 Extract Strengths & Gaps
+→ 📚 Suggest Courses
+→ 🗓️ Generate Roadmap
+→ 🚀 Suggest Mini Projects
+→ 🎨 Render UI
+
+yaml
+Copy code
+
+---
+
+# 🧪 Installation
+
+```bash
+git clone https://github.com/Lakshpri/AI-career-path-recommender.git
+cd AI-career-path-recommender
+pip install -r requirements.txt
+streamlit run app.py
+▶️ Usage
+Run the Streamlit app
+
+Enter your skills or paste résumé text
+
+Click Find my best career matches
+
+Explore:
+
+Recommended careers
+
+Skill gaps
+
+Roadmap
+
+Resources
+
+Mini projects
+
+📂 Folder Structure
+cpp
+Copy code
+│── app.py
+│── job_roles.csv
+│── requirements.txt
+│── README.md
+│── assets/ (optional screenshots)
+🌱 Future Enhancements
+Resume PDF parser
+
+Downloadable PDF career report
+
+Embedding-based similarity (BERT/Sentence Transformers)
+
+FastAPI backend for production
+
+React/Next.js frontend
+
+User login + progress tracking
+
+AI chatbot career assistant
